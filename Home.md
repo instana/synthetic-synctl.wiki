@@ -1,7 +1,7 @@
 Welcome to the synthetic-synctl wiki!
 
-## Install synctl on Windows
+## Pages
 - [Install-synctl-in-Windows](https://github.com/instana/synthetic-synctl/wiki/Install-synctl-in-Windows)
 
 ## FAQ
-- [FAQ](wiki/FAQ)
+- [how-to-uninstall-synctl-version-1.0.x](wiki/FAQ#how-to-uninstall-synctl-version-10x)
